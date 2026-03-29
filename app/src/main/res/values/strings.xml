@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SocialSparkApplication</string>
+    <string name="starimage">imagelogo</string>
+    <string name="enter_time_of_day_morning_afternoon_dinner_night">Enter time of day(Morning, Afternoon, Dinner, Night)</string>
+    <string name="reset">Reset</string>
+    <string name="get_social">Get Social</string>
+    <string name="social_spark">SOCIAL SPARK</string>
+
+
+</resources>
